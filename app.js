@@ -1,3 +1,7 @@
+require('dotenv').config();
+
+
+
 const express = require('express');
 const app = express();
 
@@ -10,5 +14,6 @@ res.send('<H1>CURSO DE EXPRESS.JS vamosss cesarr</H1> ');
 });
 
 app.listen(PORT, () =>{
-    console.log('nuestra app esta funcionando');
+    console.log('server running on port', PORT);
+    console.log(`http://localhost:${PORT}`);
 })
